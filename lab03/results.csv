@@ -1,0 +1,10 @@
+section,model,vocab_size,embed_dim,n_heads,n_layers,context_len,dropout,val_loss,best_step,bits_per_char,params,train_sec,setting,accuracy,sec
+minigpt,minigpt_v1,4000.0,128.0,4.0,4.0,64.0,0.1,7.180695676803589,199.0,3.2386671443103743,1828000,11.0,,,
+minigpt,minigpt_v2,4000.0,128.0,4.0,6.0,64.0,0.1,7.151009225845337,199.0,3.225277838081974,2223776,20.0,,,
+eval_interval,minigpt_v1_eval10,4000.0,128.0,4.0,4.0,64.0,0.1,7.166425704956055,199.0,3.2322310424265224,1828000,14.0,,,
+compare,MoritzLaurer/mDeBERTa-v3-base-mnli-xnli,,,,,,,,,,278811651,,базові,0.8888888888888888,1.93
+compare,MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli,,,,,,,,,,106995075,,базові,0.6111111111111112,0.43
+compare,MoritzLaurer/mDeBERTa-v3-base-mnli-xnli,,,,,,,,,,278811651,,український шаблон,0.9444444444444444,2.27
+compare,MoritzLaurer/mDeBERTa-v3-base-mnli-xnli,,,,,,,,,,278811651,,описові мітки,0.8333333333333334,2.42
+compare,MoritzLaurer/mDeBERTa-v3-base-mnli-xnli,,,,,,,,,,278811651,,multi_label=True,0.9444444444444444,2.0
+compare,MoritzLaurer/mDeBERTa-v3-base-mnli-xnli,,,,,,,,,,278811651,,поріг 0.5,0.7777777777777778,2.32
